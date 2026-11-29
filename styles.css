@@ -1,7 +1,25 @@
 body {
     background-color: #F5F5F5;      /*fondo de pantalla gris*/
+    max-width: 1200px;                /* ancho máximo 1200 píx */
+    margin: auto;                     /* Centrar contenido */  
+    padding: 20px;                    /* espacio interno alrededor del contenido */
 }
 
 h1 {
     color: #C00000;                 /*titulo rojo*/
+    
+}
+
+img {
+    border-radius: 10px;                                 /* Redondea las esquinas */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);           /* Sombreado */
+}
+
+footer {
+    background-color: #000; /* fondo negro */
+    color: white; /* texto blanco */
+    text-align: center; /* opcional: centra el texto */
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px; /* opcional */
 }
