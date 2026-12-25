@@ -2,7 +2,7 @@ body {
     background-color: #F5F5F5;      /*fondo de pantalla gris*/
     max-width: 1200px;                /* ancho máximo 1200 píx */
     margin: auto;                     /* Centrar contenido */  
-    padding: 20px;                    /* espacio interno alrededor del contenido */
+    padding: 20px;                    /*espacio entre el elemento y el borde*/
 }
 
 h1 {
@@ -19,7 +19,7 @@ footer {
     background-color: #000; /* fondo negro */
     color: white; /* texto blanco */
     text-align: center; /* opcional: centra el texto */
-    padding: 15px;
+    padding: 5px;          /*espacio entre el elemento y el borde*/ 
     margin-top: 5px;         /*Margen*/      
     border-radius: 10px; /* opcional */
 }
